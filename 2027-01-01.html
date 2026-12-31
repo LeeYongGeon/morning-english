@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오늘의 한마디 · make it</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1f2328;--sub:#667085;--line:#e6e2d8;--accent:#2f6f4f;--soft:#eaf3ee}
+@media(prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2126;--ink:#eceef1;--sub:#9aa3af;--line:#2c3036;--accent:#7fcfa4;--soft:#1f2e27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.65}
+main{max-width:640px;margin:0 auto;padding:28px 16px 56px}
+.date{color:var(--sub);font-size:14px;margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:2px 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.hero{padding:26px 20px;text-align:center;margin-top:14px}
+.hero .en{font-size:30px;font-weight:800;line-height:1.25;margin:10px 0 6px;overflow-wrap:anywhere}
+.hero .ko{font-size:18px;margin:0}
+.hero .nu{color:var(--sub);margin:4px 0 0;font-size:15px}
+.hero .src{color:var(--sub);font-size:14px;margin:12px 0 0}
+h1{font-size:24px;margin:4px 0 18px;line-height:1.35}
+h2{font-size:15px;color:var(--sub);margin:0 0 8px;letter-spacing:.02em}
+.card p{margin:0}
+.talk p{font-size:17px}
+.talk .t{color:var(--sub);font-size:15px;margin-top:8px}
+.tip{border-left:3px solid var(--accent);padding-left:12px}
+.song .title{font-weight:800;font-size:18px;margin-bottom:6px}
+.song .title .tag{margin-left:4px;font-size:12px;vertical-align:middle}
+.song .listen{margin-top:10px;font-size:15px}
+ul.sim{list-style:none;padding:0;margin:0}
+ul.sim li{padding:8px 0;border-bottom:1px solid var(--line)}
+ul.sim li:last-child{border-bottom:0;padding-bottom:0}
+ul.sim b{display:block}
+ul.sim span{color:var(--sub);font-size:15px}
+.sec{font-size:15px;color:var(--sub);margin:26px 2px 4px}
+.hint{color:var(--sub);font-size:14px;margin:0 2px 10px}
+.flips{display:grid;gap:10px}
+.flip{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;text-align:left;cursor:pointer;width:100%}
+.flip small{display:block;color:var(--sub);font-size:13px;margin-bottom:2px}
+.flip .front{font-size:17px}
+.flip .back{display:none;font-size:20px;font-weight:800;color:var(--accent);margin-top:6px}
+.flip.open{border-color:var(--accent);background:var(--soft)}
+.flip.open .back{display:block}
+footer{color:var(--sub);font-size:14px;text-align:center;margin-top:28px}
+a{color:var(--accent)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.bar button{font:inherit;font-size:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.bar button.on{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:700}
+.rows{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;color:var(--sub);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.e{font-weight:700}
+td small{display:block;color:var(--sub);font-weight:400;font-size:12px}
+td a{color:inherit;text-decoration:none}
+.hide-en td.e .v,.hide-ko td.k .v{background:var(--line);color:transparent;border-radius:6px;cursor:pointer;user-select:none}
+.hide-en td.e .v.show,.hide-ko td.k .v.show{background:none;color:inherit}
+</style>
+</head>
+<body>
+<main>
+<p class="date">2027년 1월 1일 금요일</p>
+<section class="card hero"><span class="tag">오늘의 한마디 · 팝송</span>
+<p class="en">make it</p>
+<p class="ko">해내다, 성공하다</p>
+<p class="nu">버텨서 결국 해낸 느낌</p>
+<p class="src">♪ Bon Jovi - Livin&#x27; on a Prayer</p></section>
+<section class="card song"><h2>이 노래는요</h2>
+<p class="title">Bon Jovi - Livin&#x27; on a Prayer <span class="tag">희망찬 록 앤섬</span></p>
+<p>1986년에 나온 미국 록 밴드 본 조비의 대표곡으로, 지금도 스포츠 경기장이나 노래방에서 떼창이 터지는 록 명곡이에요. 돈도 없고 하루하루가 빠듯한 젊은 연인 토미와 지나가 서로를 붙잡고 꿋꿋이 버티는 이야기를 담고 있어요. 노래에서 make it은 &#x27;우리가 해내든 못 해내든 함께라면 괜찮다&#x27;는 마음으로 쓰여서, 결과보다 함께 버티는 게 중요하다는 뜨거운 응원처럼 들려요.</p>
+<p class="listen"><a href="https://www.youtube.com/results?search_query=Bon+Jovi+-+Livin%27+on+a+Prayer" target="_blank" rel="noopener">유튜브에서 들어 보기</a></p></section>
+<section class="card"><h2>이런 느낌이에요</h2><p>make it은 &#x27;만들다&#x27;가 아니라 &#x27;목표 지점까지 무사히 가 닿다&#x27;는 느낌이에요. 그래서 시간 안에 도착할 때도, 시험에 붙을 때도, 힘든 시기를 버텨 낼 때도 다 make it 하나로 통해요. 가수나 배우가 &#x27;드디어 떴다&#x27;고 할 때도 He finally made it! 이라고 하죠. 결승선에 숨을 헐떡이며 들어오는 장면을 떠올리면 딱 맞아요.</p></section>
+<section class="card talk"><h2>이렇게 써요</h2><p>A: The train leaves in five minutes!<br>B: Run! We can still make it!</p><p class="t">A: 기차 5분 뒤에 출발해!<br>B: 뛰어! 아직 탈 수 있어!</p></section>
+<section class="card"><h2>한 끗 차이</h2><p class="tip">약속에 못 갈 때 Sorry, I can&#x27;t make it tonight. 이라고 하면 &#x27;오늘 못 갈 것 같아&#x27;라는 자연스러운 거절이 돼요.</p></section>
+<section class="card"><h2>비슷한 말</h2><ul class="sim">
+<li><b>pull it off</b><span>어려운 일을 기어이 해내다, 더 극적인 느낌</span></li>
+<li><b>get there</b><span>목표에 점점 가까워지다, 과정에 초점</span></li>
+<li><b>come through</b><span>위기를 이겨 내다, 기대에 부응하다</span></li>
+</ul></section>
+<p class="sec">기억나요?</p>
+<p class="hint">뜻을 보고 영어를 떠올린 다음, 카드를 눌러 확인해 보세요.</p>
+<div class="flips">
+<button type="button" class="flip"><small>어제</small><span class="front">내 실수야, 미안.</span><span class="back">My bad.</span></button>
+<button type="button" class="flip"><small>3일 전</small><span class="front">완전 거저야</span><span class="back">It&#x27;s a steal.</span></button>
+<button type="button" class="flip"><small>일주일 전</small><span class="front">진정해, 좀 쉬어</span><span class="back">chill out</span></button>
+<button type="button" class="flip"><small>12/30</small><span class="front">다시 일어서다</span><span class="back">get back on your feet</span></button>
+<button type="button" class="flip"><small>12/28</small><span class="front">다시 사귀다</span><span class="back">get back together</span></button>
+<button type="button" class="flip"><small>12/23</small><span class="front">나타나다, 얼굴 비추다</span><span class="back">show up</span></button>
+</div>
+<footer><a href="./">지금까지의 표현 모아 보기</a></footer>
+<script>
+[].forEach.call(document.querySelectorAll('.flip'),function(b){b.addEventListener('click',function(){b.classList.toggle('open');});});
+</script>
+</main>
+</body>
+</html>
+<!-- build:1798758618 -->
